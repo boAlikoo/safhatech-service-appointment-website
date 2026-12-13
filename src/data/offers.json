@@ -1,0 +1,18 @@
+[
+  {
+    "id": "signature-package",
+    "title": {
+      "en": "The Haircut & Beard Package",
+      "ar": "باقة قصّ الشعر واللحية"
+    },
+    "description": {
+      "en": "A signature haircut, beard sculpt, hot towel, and premium styling.",
+      "ar": "قصّة شعر مميّزة وتحديد اللحية ومنشفة ساخنة وتصفيف فاخر."
+    },
+    "priceCents": 1300,
+    "originalPriceCents": 1500,
+    "serviceId": "haircut-beard",
+    "enabled": true,
+    "order": 1
+  }
+]

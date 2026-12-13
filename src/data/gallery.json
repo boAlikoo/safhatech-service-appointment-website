@@ -1,0 +1,66 @@
+[
+  {
+    "id": "fade",
+    "image": "/images/fade.webp",
+    "alt": {
+      "en": "Classic cut and a sculpted beard",
+      "ar": "قصّة كلاسيكية ولحية محدّدة"
+    }
+  },
+  {
+    "id": "crop",
+    "image": "/images/crop.webp",
+    "alt": {
+      "en": "Textured crop and tapered sides",
+      "ar": "قصّة مجعّدة وجوانب متدرّجة"
+    }
+  },
+  {
+    "id": "beard",
+    "image": "/images/beard.webp",
+    "alt": {
+      "en": "Precision beard detailing",
+      "ar": "تحديد دقيق للحية"
+    }
+  },
+  {
+    "id": "towel",
+    "image": "/images/towel.webp",
+    "alt": {
+      "en": "Traditional hot-towel grooming",
+      "ar": "عناية تقليدية بمنشفة دافئة"
+    }
+  },
+  {
+    "id": "interior",
+    "image": "/images/interior.webp",
+    "alt": {
+      "en": "Inside the barbershop",
+      "ar": "داخل الصالون"
+    }
+  },
+  {
+    "id": "taper",
+    "image": "/images/taper.webp",
+    "alt": {
+      "en": "Side-part haircut with a clean taper",
+      "ar": "قصّة بفرق جانبي وتدرّج نظيف"
+    }
+  },
+  {
+    "id": "razor",
+    "image": "/images/razor.webp",
+    "alt": {
+      "en": "Traditional straight-razor grooming",
+      "ar": "عناية تقليدية بالموس"
+    }
+  },
+  {
+    "id": "chair",
+    "image": "/images/chair.webp",
+    "alt": {
+      "en": "Vintage barber chair and station",
+      "ar": "كرسي حلّاق كلاسيكي"
+    }
+  }
+]

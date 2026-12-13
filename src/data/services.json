@@ -1,0 +1,62 @@
+[
+  {
+    "id": "classic",
+    "name": {
+      "en": "Classic Haircut",
+      "ar": "قصّة شعر كلاسيكية"
+    },
+    "description": {
+      "en": "Precision cut tailored to your hair type, with a hot towel and styling.",
+      "ar": "قصّة تناسب نوع شعرك مع منشفة ساخنة وتصفيف."
+    },
+    "priceCents": 1000,
+    "duration": 30,
+    "enabled": true,
+    "order": 1
+  },
+  {
+    "id": "beard",
+    "name": {
+      "en": "Beard Trim",
+      "ar": "تهذيب اللحية"
+    },
+    "description": {
+      "en": "Expert shaping with a hot towel and conditioning oils.",
+      "ar": "تحديد متقن مع منشفة ساخنة وزيوت للعناية."
+    },
+    "priceCents": 500,
+    "duration": 15,
+    "enabled": true,
+    "order": 2
+  },
+  {
+    "id": "haircut-beard",
+    "name": {
+      "en": "Haircut & Beard",
+      "ar": "قصّ الشعر واللحية"
+    },
+    "description": {
+      "en": "Our signature combination of a precision cut, beard sculpt and hot towel.",
+      "ar": "قصّ دقيق للشعر وتحديد اللحية مع منشفة ساخنة."
+    },
+    "priceCents": 1300,
+    "duration": 45,
+    "enabled": true,
+    "order": 3
+  },
+  {
+    "id": "premium",
+    "name": {
+      "en": "Premium Grooming",
+      "ar": "عناية رجالية فاخرة"
+    },
+    "description": {
+      "en": "Signature haircut, beard grooming or hot razor shave, and facial massage.",
+      "ar": "قصّة مميّزة وعناية باللحية أو حلاقة ساخنة وتدليك للوجه."
+    },
+    "priceCents": 2000,
+    "duration": 60,
+    "enabled": true,
+    "order": 4
+  }
+]

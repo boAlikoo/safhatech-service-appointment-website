@@ -1,0 +1,59 @@
+{
+  "id": "gentlemans-cut",
+  "name": {
+    "en": "The Gentleman's Cut",
+    "ar": "ذا جنتلمانز كت"
+  },
+  "wordmark": {
+    "en": "The Gentleman’s Cut",
+    "ar": "ذا جنتلمانز كت"
+  },
+  "signature": {
+    "en": "Grooming · Beirut",
+    "ar": "عناية رجالية · بيروت"
+  },
+  "description": {
+    "en": "Precision cuts, considered grooming, and Lebanese hospitality.",
+    "ar": "قصّات متقنة وعناية رجالية مع ضيافة لبنانية."
+  },
+  "address": {
+    "en": "Gouraud Street, Gemmayzeh, Beirut",
+    "ar": "شارع غورو، الجميزة، بيروت"
+  },
+  "demo": true,
+  "timezone": "Asia/Beirut",
+  "contact": {
+    "phone": "",
+    "whatsapp": "",
+    "instagram": "",
+    "maps": ""
+  },
+  "hero": {
+    "title": [
+      {
+        "en": "Sharp Looks.",
+        "ar": "إطلالة أنيقة."
+      },
+      {
+        "en": "Timeless Style.",
+        "ar": "أسلوب يدوم."
+      }
+    ],
+    "description": {
+      "en": "Beirut’s grooming destination for the modern gentleman. Tailored craftsmanship and timeless Lebanese hospitality.",
+      "ar": "وجهتك للعناية الرجالية في بيروت. حِرفة متقنة وضيافة لبنانية أصيلة."
+    },
+    "image": "/images/hero.webp",
+    "alt": {
+      "en": "A barber tending to a client in a warmly lit barbershop",
+      "ar": "حلّاق يعتني بزبون في صالون دافئ الإضاءة"
+    }
+  },
+  "storefront": {
+    "image": "/images/storefront.webp",
+    "alt": {
+      "en": "Illustration of a warmly lit storefront on a Beirut street",
+      "ar": "صورة توضيحية لواجهة صالون مضاءة في أحد شوارع بيروت"
+    }
+  }
+}

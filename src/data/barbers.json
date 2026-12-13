@@ -1,0 +1,40 @@
+[
+  {
+    "id": "ahmad",
+    "name": {
+      "en": "Ahmad",
+      "ar": "أحمد"
+    },
+    "role": {
+      "en": "Head Barber & Styling Specialist",
+      "ar": "كبير الحلّاقين وأخصائي التصفيف"
+    },
+    "description": {
+      "en": "Precision cuts, classic shapes, and modern styling.",
+      "ar": "قصّات دقيقة وتسريحات كلاسيكية وعصرية."
+    },
+    "portrait": "/images/ahmad.webp",
+    "years": 12,
+    "enabled": true,
+    "order": 1
+  },
+  {
+    "id": "karim",
+    "name": {
+      "en": "Karim",
+      "ar": "كريم"
+    },
+    "role": {
+      "en": "Master Beard Specialist",
+      "ar": "خبير العناية باللحية"
+    },
+    "description": {
+      "en": "Traditional straight-razor shaves and meticulous beard sculpting.",
+      "ar": "حلاقة تقليدية بالموس وتحديد دقيق للحية."
+    },
+    "portrait": "/images/karim.webp",
+    "years": 10,
+    "enabled": true,
+    "order": 2
+  }
+]
