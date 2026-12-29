@@ -29,7 +29,7 @@ export function Gallery({ images, lang, t }) {
   const step = (direction) => setIndex((current) => (current + direction + images.length) % images.length);
   return <section className="section raised" id="gallery"><div className="shell">
     <SectionTitle eyebrow={t.galleryEyebrow} title={t.galleryTitle} />
-    <div className="gallery-grid">{images.map((item, position) => <button type="button" key={item.id} onClick={() => setIndex(position)}>
+    <div className="gallery-grid">{images.map((item, position) => <button type="button" key={item.id} onClick={() => setIndex(position)} data-reveal style={{ '--i': position }}>
       <img src={item.image} alt={item.alt[lang]} loading="lazy" />
       {item.caption && <span>{item.caption[lang]}</span>}
     </button>)}</div>

@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { ArrowUpRight, Instagram, MapPin, Menu, MessageCircle, Phone, X } from 'lucide-react';
 import { timeLabel } from '../utils/schedule.js';
 import { whatsappUrl } from '../utils/appointment.js';
@@ -9,7 +9,15 @@ function Wordmark({ business, lang }) {
 
 export function Header({ business, nav, lang, setLang, currency, setCurrency, settings, booking, t }) {
   const [menu, setMenu] = useState(false);
-  return <header className="site-header" onKeyDown={(event) => {
+  const [scrolled, setScrolled] = useState(false);
+  // Compacts the header once the visitor scrolls past the top of the page.
+  useEffect(() => {
+    const update = () => setScrolled(window.scrollY > 24);
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    return () => window.removeEventListener('scroll', update);
+  }, []);
+  return <header className={'site-header' + (scrolled ? ' is-scrolled' : '')} onKeyDown={(event) => {
     if (event.key === 'Escape' && menu) { setMenu(false); document.getElementById('menu-toggle').focus(); }
   }}>
     <div className="shell header-row">
@@ -55,7 +63,7 @@ export function Contact({ business, hours, settings, lang, locale, t }) {
   const links = contactLinks(business, settings.features, t);
   return <section id="contact" className="section contact-section">
     <div className="shell contact-grid">
-      <div><p className="eyebrow">{t.visit}</p><h2>{business.name[lang]}</h2><p className="muted">{business.address[lang]}</p>
+      <div data-reveal><p className="eyebrow">{t.visit}</p><h2>{business.name[lang]}</h2><p className="muted">{business.address[lang]}</p>
         <h3>{t.hours}</h3>
         <ul className="hours">{days.map(({ start, end, value }) => <li key={start}>
           {dayName(start)}{start !== end && ' – ' + dayName(end)}: <bdi>{value}</bdi>
@@ -64,7 +72,7 @@ export function Contact({ business, hours, settings, lang, locale, t }) {
           <a className="button secondary" key={label} href={url}><_Icon size={16} aria-hidden="true" />{label}</a>)}</div>}
         {business.demo && <p className="muted demo-note">{t.contactHint}</p>}
       </div>
-      {business.storefront && <img className="storefront" src={business.storefront.image} alt={business.storefront.alt[lang]} loading="lazy" />}
+      {business.storefront && <div className="storefront-frame" data-reveal><img className="storefront" src={business.storefront.image} alt={business.storefront.alt[lang]} loading="lazy" /></div>}
     </div>
   </section>;
 }

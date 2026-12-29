@@ -15,6 +15,7 @@ import en from './locales/en.json';
 import ar from './locales/ar.json';
 import { activeOffers, activeOrdered, blankRequest, eligibleBarbers, offerComparisonPrice, priceLabel } from './utils/appointment.js';
 import { businessClock, openingStatus, requestTimes, timeLabel } from './utils/schedule.js';
+import { useReveal } from './hooks/useReveal.js';
 
 const storageKey = 'safhatech:' + business.id + ':preferences';
 const { features, appointment: policy, exchangeRate } = settings;
@@ -49,6 +50,8 @@ export default function App() {
   const booking = features.appointments && services.length > 0;
   const showGallery = features.gallery && gallery.length > 0;
   const nav = ['home', services.length && 'services', barbers.length && 'barbers', active.length && 'offers', showGallery && 'gallery', 'contact'].filter(Boolean);
+
+  useReveal(lang + currency);
 
   useEffect(() => {
     document.documentElement.lang = lang;
@@ -99,10 +102,11 @@ export default function App() {
     <main id="content">
       <section className="hero" id="home" aria-labelledby="hero-heading">
         <img src={business.hero.image} alt={business.hero.alt[lang]} fetchPriority="high" />
+        <span className="hero-pole" aria-hidden="true" />
         <div className="shell hero-content">
-          {features.status && <p className="opening"><span />{open ? t.open : t.closed}
+          {features.status && <p className={'opening' + (open ? ' is-open' : '')}><span />{open ? t.open : t.closed}
             {open && <> · <bdi>{timeLabel(open.opens, locale)} – {timeLabel(open.closes, locale)}</bdi></>}</p>}
-          <h1 id="hero-heading">{business.hero.title.map((line) => <span key={line.en}>{line[lang]}</span>)}</h1>
+          <h1 id="hero-heading">{business.hero.title.map((line, index) => <span key={line.en} className="hero-line" style={{ '--i': index }}><span>{line[lang]}</span>{' '}</span>)}</h1>
           <p className="hero-description">{business.hero.description[lang]}</p>
           <div className="hero-actions">
             {booking ? <a href="#appointment" className="button primary">{t.request}</a> :

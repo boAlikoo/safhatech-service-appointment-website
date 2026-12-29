@@ -58,7 +58,7 @@ export default function Appointment({ form, setForm, business, services, barbers
   return <section id="appointment" className="section appointment-section"><div className="shell">
     <div tabIndex={-1} id="appointment-heading"><SectionTitle eyebrow={t.reservation} title={t.request} /></div>
     <p className="appointment-note muted">{t.confirm}</p>
-    <form className="appointment-form" ref={formRef} onSubmit={submit} noValidate>
+    <form className="appointment-form" ref={formRef} onSubmit={submit} noValidate data-reveal>
       <div className="form-grid">
         <label htmlFor="field-serviceId">{t.service}
           <select {...field('serviceId')} value={form.serviceId} required>

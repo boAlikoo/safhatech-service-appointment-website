@@ -29,6 +29,7 @@ The stack is React with JavaScript, Vite, Tailwind CSS, and Lucide React. No ser
 - `src/data/` and `src/locales/` hold editable JSON content. See the [Customization Guide](CUSTOMIZATION_GUIDE.md).
 - `public/images/` holds local optimized WebP photos. `public/favicon.svg` and `index.html` hold site metadata and the icon.
 - `tests/` and `scripts/` hold tests and local validation.
+- `src/styles.css` holds the visual design. Its "Parlour layer" adds the barber-pole stripes, numbered price board, ticket-style offer, framed portraits, and motion. `src/hooks/useReveal.js` adds scroll reveals. All colours come from `theme.json`. Visitors who prefer reduced motion get a static page.
 
 ## Demo and appointment rules
 

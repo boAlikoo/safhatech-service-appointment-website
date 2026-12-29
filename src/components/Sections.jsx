@@ -1,13 +1,13 @@
-import { ArrowUpRight } from 'lucide-react';
+import { ArrowUpRight, Scissors } from 'lucide-react';
 
 export function SectionTitle({ eyebrow, title }) {
-  return <div className="section-title"><p className="eyebrow">{eyebrow}</p><h2>{title}</h2></div>;
+  return <div className="section-title" data-reveal><p className="eyebrow"><Scissors size={13} aria-hidden="true" />{eyebrow}</p><h2>{title}</h2></div>;
 }
 
 export function Services({ services, lang, t, price, choose, booking }) {
   return <section className="section" id="services"><div className="shell">
     <SectionTitle eyebrow={t.serviceEyebrow} title={t.serviceTitle} />
-    <ul className="service-list">{services.map((service) => <li key={service.id}>
+    <ul className="service-list">{services.map((service, index) => <li key={service.id} data-reveal style={{ '--i': index }}>
       <div className={booking ? "service-row service-row-action" : "service-row"}>
         {service.image && <img src={service.image} alt="" loading="lazy" />}
         <h3>{booking ? <button type="button" onClick={() => choose({ serviceId: service.id })}>{service.name[lang]}<ArrowUpRight size={15} aria-hidden="true" /></button> : service.name[lang]}
@@ -22,8 +22,8 @@ export function Services({ services, lang, t, price, choose, booking }) {
 export function Barbers({ barbers, lang, t, choose, booking }) {
   return <section className="section raised" id="barbers"><div className="shell">
     <SectionTitle eyebrow={t.barberEyebrow} title={t.barberTitle} />
-    <div className="profile-grid" data-count={barbers.length}>{barbers.map((barber) => <article className="profile" key={barber.id}>
-      <img src={barber.portrait} alt={barber.name[lang]} loading="lazy" />
+    <div className="profile-grid" data-count={barbers.length}>{barbers.map((barber, index) => <article className="profile" key={barber.id} data-reveal style={{ '--i': index }}>
+      <div className="profile-photo"><img src={barber.portrait} alt={barber.name[lang]} loading="lazy" /></div>
       <h3>{barber.name[lang]}</h3><p className="profile-role">{barber.role[lang]}</p>
       <p className="muted">{barber.description[lang]}</p>
       {barber.years != null && <p className="muted">{t.experience.replace('{years}', barber.years)}</p>}
@@ -36,7 +36,7 @@ export function Barbers({ barbers, lang, t, choose, booking }) {
 
 export function Offers({ offers, lang, t, price, choose, booking }) {
   return <section className="section offer-section" id="offers" aria-label={t.offers}><div className="shell offer-grid" data-count={offers.length}>
-    {offers.map((offer) => <article className="offer-card" key={offer.id}>
+    {offers.map((offer, index) => <article className="offer-card" key={offer.id} data-reveal style={{ '--i': index }}>
       {offer.image && <img src={offer.image} alt="" loading="lazy" />}
       <p className="eyebrow">{t.offerEyebrow}</p><h2>{offer.title[lang]}</h2>
       <p className="offer-price"><strong><bdi>{price(offer.priceCents)}</bdi></strong>
